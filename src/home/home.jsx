@@ -44,7 +44,9 @@ export const HomeComponent = () => {
               <Link to="/productos" className='boton-producto'>Productos</Link> 
             </div>
             <div className='logos'>
-              <img src="/assets/facebook.png" alt="facebook" />
+              <a href='https://www.facebook.com/profile.php?id=100085290251117' target='_blank' rel='noopener noreferrer'>
+                <img src="/assets/facebook.png" alt="facebook" href="https://www.facebook.com/profile.php?id=100085290251117"/>
+              </a>
               <img src="/assets/instagram.png" alt="instagram" />
               <img src="/assets/whatsapp.png" alt="whatsapp" />
             </div>
